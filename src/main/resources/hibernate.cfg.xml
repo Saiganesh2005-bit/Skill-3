@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-configuration PUBLIC
+"-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+"http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+
+    <session-factory>
+
+        <!-- Database Driver -->
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <!-- Database URL -->
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/inventorydb
+        </property>
+
+        <!-- Database Username -->
+        <property name="hibernate.connection.username">
+            root
+        </property>
+
+        <!-- Database Password -->
+        <property name="hibernate.connection.password">
+            root
+        </property>
+
+        <!-- MySQL Dialect -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MySQL8Dialect
+        </property>
+
+        <!-- Show SQL Queries -->
+        <property name="hibernate.show_sql">
+            true
+        </property>
+
+        <!-- Automatically Create or Update Tables -->
+        <property name="hibernate.hbm2ddl.auto">
+            update
+        </property>
+
+        <!-- Mapping Class -->
+        <mapping class="com.inventory.Product"/>
+
+    </session-factory>
+
+</hibernate-configuration>
